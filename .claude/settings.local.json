@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(MANPAGER=cat man 2 open)",
+      "Bash(col:*)",
+      "Bash(git clone:*)",
+      "Bash(apropos:*)",
+      "Bash(swift build:*)",
+      "Bash(timeout 5 swift run:*)",
+      "Bash(printf:*)",
+      "Bash(timeout:*)",
+      "Bash(gtimeout:*)"
+    ]
+  }
+}
